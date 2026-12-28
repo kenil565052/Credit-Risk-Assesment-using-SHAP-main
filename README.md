@@ -403,8 +403,4 @@ final saved model.
     bias assessment, privacy safeguards, security controls, monitoring,
     regulatory review, and human oversight.
 
-## License
-
-No license information was provided with the project files. Add a
-`LICENSE` file if you intend to make the repository publicly reusable,
-and choose a license whose terms you understand.
+For any queries, contact: kenilprajapati4@gmail.com
